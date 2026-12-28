@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 18</title>
+</head>
+<body style="background-color: #fef2f2; color: #1f2937; font-family: Arial, sans-serif;">
+
+  <header style="background-color: #991b1b; color: #ffffff; padding: 20px; text-align: center;">
+    <h1>ABC College Admission 2026</h1>
+  </header>
+
+  <main style="background-color: #ffffff; padding: 20px;">
+    <section>
+      <h2 style="color: #991b1b;">Courses and Fees</h2>
+
+      <table border="1" cellpadding="8" cellspacing="0" style="border-color: #fecaca; width: 100%; background-color: #fff5f5;">
+        <caption style="color: #7f1d1d; font-weight: bold;">Available Courses</caption>
+        <thead>
+          <tr style="background-color: #fee2e2; color: #991b1b;">
+            <th>Course</th>
+            <th>Seats</th>
+            <th>Fees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>&#8377;90,000</td>
+          </tr>
+          <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td>&#8377;45,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section style="margin-top: 20px;">
+      <form action="apply.php" method="post">
+        <fieldset style="border-color: #fca5a5; background-color: #fff5f5;">
+          <legend style="color: #991b1b; font-weight: bold;">Application Form</legend>
+
+          <p>
+            <label for="student-name" style="color: #111827;">Name:</label><br>
+            <input type="text" id="student-name" name="student_name" placeholder="Enter your full name" required style="background-color: #ffffff; color: #111827; border: 1px solid #fca5a5;">
+          </p>
+
+          <p>
+            <label for="student-email" style="color: #111827;">Email:</label><br>
+            <input type="email" id="student-email" name="student_email" placeholder="you@example.com" required style="background-color: #ffffff; color: #111827; border: 1px solid #fca5a5;">
+          </p>
+
+          <p>
+            <label for="course-select" style="color: #111827;">Course:</label><br>
+            <select id="course-select" name="course" required style="background-color: #ffffff; color: #111827; border: 1px solid #fca5a5;">
+              <option value="btech-cse" selected>B.Tech CSE</option>
+              <option value="bca">BCA</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="statement" style="color: #111827;">Statement:</label><br>
+            <textarea id="statement" name="statement" rows="4" cols="40" placeholder="Why do you want to join?" required style="background-color: #ffffff; color: #111827; border: 1px solid #fca5a5;"></textarea>
+          </p>
+
+          <p>
+            <button type="submit" style="background-color: #b91c1c; color: #ffffff; border: none; padding: 8px 16px;">Apply</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer style="background-color: #991b1b; color: #ffffff; padding: 12px; text-align: center;">
+    <p>&copy; 2026 ABC College</p>
+  </footer>
+
+</body>
+</html>
